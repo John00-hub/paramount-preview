@@ -211,10 +211,13 @@
   /* principal */
   .vnote{font-size:12.6px;color:var(--muted);line-height:1.6;margin:10px 0 0;max-width:520px}
   .vnote b{color:var(--text);font-weight:600}
-  .mission{max-width:760px;margin:34px 0 6px;padding:22px 26px;background:var(--paper);
-    border:1px solid var(--line-soft);border-left:3px solid var(--brass)}
-  .mission p{margin:0;color:var(--text);font-size:15.2px;line-height:1.72}
-  .mission .eyebrow{margin-bottom:9px}
+  .band-mission{background:var(--paper-2);border-top:1px solid var(--line-soft);
+    border-bottom:1px solid var(--line-soft);padding-top:64px;padding-bottom:64px}
+  .mwrap{max-width:780px}
+  .mwrap p{color:var(--text);font-size:15.4px;line-height:1.78;margin:0 0 16px}
+  .mwrap p:last-child{margin-bottom:0}
+  .mlead{font-size:17.4px !important;line-height:1.66;color:var(--ink);font-weight:500}
+  .mwrap p::first-letter{}
   .principal{display:grid;grid-template-columns:280px 1fr;gap:clamp(26px,4vw,54px);align-items:center}
   .pmark{
     aspect-ratio:4/5;border:1px solid var(--line);border-radius:3px;
@@ -384,7 +387,7 @@
       <a href="#practice">Practice</a>
       <a href="#chambers">Team</a>
       <a href="#office">Office</a>
-      <a href="#contact">Contact</a>
+      <a href="#mission">Mission</a> <a href="#contact">Contact</a>
     </nav>
     <a class="btn btn-solid" href="tel:+2347069004478">Call the chambers</a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
@@ -644,26 +647,12 @@
             Notarial authority is personal and verifiable. The register entry can be checked before you instruct
             the chambers.
           </p>
-          <a class="verify" href="https://notary.gov.ng/verification/verify-notary" target="_blank" rel="noopener">
-            Verify SCN020097 on the Supreme Court register
+          <a class="verify" href="https://notary.gov.ng/verification/find" target="_blank" rel="noopener">
+            Find Chidi Peter Casimir on the Supreme Court register
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
-          <p class="vnote">On that page, type <b>020097</b> in the Supreme Court number box and submit. The register is the official record of every certified Notary Public in Nigeria.</p>
+          <p class="vnote">That page is the official Electronic Notary Register of the Supreme Court of Nigeria. Set the state to <b>Abuja Capital Territory</b> and search for <b>CHIDI CASIMIR</b>, SCN020097. For an institutional check, the same site has a direct Supreme Court number lookup.</p>
         </div>
-      </div>
-
-      <div class="mission">
-        <p class="eyebrow">Our mission</p>
-        <p>
-          Paramount Chambers &amp; Notary Public is a law firm that delivers professional, ethical and bespoke
-          legal and notarial services, tailored to the satisfaction of individual and corporate clients in
-          Nigeria and abroad. The practice specialises in certified notarial acts, civil and criminal
-          litigation, debt recovery, landlord and tenant disputes, business registration and compliance, and
-          trademarks and patents. The chambers sits in the Central Business District of Abuja and is available
-          on phone and online, twenty four hours. Our vision is to draw on legal expertise built over more than
-          thirty years of advanced practice, anchored on the ethical values of the profession, to reach the
-          best possible outcome for every client.
-        </p>
       </div>
 
       <div class="counsel">
@@ -813,6 +802,33 @@
   </section>
 
 </main>
+
+
+  <section class="block band-mission" id="mission">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Our mission</p>
+        <h2>Professional, ethical and <em>bespoke</em> service, for clients at home and abroad.</h2>
+      </div>
+      <div class="mwrap">
+        <p class="mlead">
+          Paramount Chambers &amp; Notary Public is a law firm that delivers professional, ethical and bespoke
+          legal and notarial services, tailored to the satisfaction of individual and corporate clients in
+          Nigeria and abroad.
+        </p>
+        <p>
+          The practice specialises in certified notarial acts, civil and criminal litigation, debt recovery,
+          landlord and tenant disputes, business registration and compliance, and trademarks and patents. The
+          chambers sits in the Central Business District of Abuja and is available on phone and online, twenty
+          four hours.
+        </p>
+        <p>
+          Our vision is to draw on legal expertise built over more than thirty years of advanced practice,
+          anchored on the ethical values of the profession, to reach the best possible outcome for every client.
+        </p>
+      </div>
+    </div>
+  </section>
 
 <footer>
   <div class="wrap">
