@@ -183,6 +183,12 @@
   .ncard h3{margin-bottom:9px}
   .ncard p{font-size:13.5px;color:var(--muted);line-height:1.7}
   .ncard.wide{grid-column:span 2}
+  .btn-send{
+    display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:16px;
+    font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--brass-hi);text-decoration:none;border-bottom:1px solid var(--line);transition:color .3s,border-color .3s,gap .3s;
+  }
+  .btn-send:hover{color:var(--ink);border-color:var(--brass);gap:11px}
 
   /* e-affidavit */
   .ea{background:var(--deep);color:var(--deep-text);border-radius:4px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,48px);align-items:start}
@@ -204,6 +210,13 @@
   .ea-card .note{margin-top:18px;padding-top:16px;border-top:1px solid rgba(192,160,98,.2);font-size:12px;color:var(--deep-muted)}
   .ea .btn{margin-top:24px}
 
+  /* reviews */
+  .rgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .rcard{background:var(--paper-2);border:1px solid var(--line-soft);border-left:2px solid var(--brass);padding:clamp(20px,2.6vw,28px);border-radius:2px;margin:0}
+  .rstars{color:var(--brass);font-size:12px;letter-spacing:.28em;margin-bottom:12px}
+  .rcard blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.02rem,1.7vw,1.16rem);line-height:1.55;color:var(--ink)}
+  .rcard figcaption{margin-top:14px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);font-weight:600}
+
   /* practice */
   .pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:3px;overflow:hidden}
   .pcard{background:var(--paper);padding:clamp(24px,3vw,34px)}
@@ -214,7 +227,7 @@
   .pcard li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border:1px solid var(--brass);transform:rotate(45deg)}
 
   /* principal */
-  .principal{display:grid;grid-template-columns:300px 1fr;gap:clamp(26px,4vw,54px);align-items:center}
+  .principal{display:grid;grid-template-columns:280px 1fr;gap:clamp(26px,4vw,54px);align-items:center}
   .pmark{
     aspect-ratio:4/5;border:1px solid var(--line);border-radius:3px;
     background:linear-gradient(165deg,var(--paper-2),var(--paper));
@@ -223,7 +236,7 @@
   .pmark svg{width:56%;height:56%;opacity:.5;color:var(--brass)}
   .pmark::after{content:'PC';position:absolute;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:.16em;color:var(--ink);opacity:.85;bottom:18px;right:20px}
   .principal h2{margin-bottom:8px}
-  .principal .role{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-hi);font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+  .principal .role{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-hi);font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
   .principal .role::before{content:'';width:26px;height:1px;background:currentColor}
   .principal p{color:var(--muted);max-width:56ch;margin-bottom:14px;font-size:14.5px}
   .verify{display:inline-flex;align-items:center;gap:9px;margin-top:8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--brass-hi);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:6px;min-height:44px}
@@ -300,6 +313,12 @@
     .hero .wrap{grid-template-columns:1fr}
     .ngrid{grid-template-columns:repeat(2,1fr)}
     .ncard.wide{grid-column:span 2}
+  .btn-send{
+    display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:16px;
+    font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--brass-hi);text-decoration:none;border-bottom:1px solid var(--line);transition:color .3s,border-color .3s,gap .3s;
+  }
+  .btn-send:hover{color:var(--ink);border-color:var(--brass);gap:11px}
     .creds .wrap{grid-template-columns:repeat(2,1fr)}
     .creds div:nth-child(3){border-left:0}
     .creds div:nth-child(n+3){border-top:1px solid var(--line-soft)}
@@ -309,6 +328,7 @@
     .office{grid-template-columns:1fr}
     .cgrid{grid-template-columns:1fr}
     .pgrid{grid-template-columns:1fr}
+    .rgrid{grid-template-columns:1fr}
   }
   @media (max-width:760px){
     html{scroll-padding-top:100px}
@@ -337,7 +357,7 @@
 
 <div class="strip">
   <div class="wrap">
-    <span class="addr">Suite D23, Danziyal Plaza, NAL Boulevard, Central Business District, Abuja</span>
+    <span class="addr">Suite D23, 3rd floor, Danziyal Plaza, NAL Boulevard, Central Business District, Abuja</span>
     <span><span class="open">Open now</span><span class="dot">&middot;</span>Closes 6 PM<span class="dot">&middot;</span>Mon to Sat</span>
     <span><a href="tel:+2347069004478">+234 706 900 4478</a><span class="dot">&middot;</span><a href="tel:+2349037902114">+234 903 790 2114</a></span>
   </div>
@@ -390,7 +410,7 @@
         <div class="trust">
           <div>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-            <span><b>4.9 on Google</b>Rated by clients at the Abuja office</span>
+            <span><b>4.9 on Google</b>From 64 client reviews</span>
           </div>
           <div>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
@@ -421,7 +441,7 @@
   <div class="creds">
     <div class="wrap">
       <div><b>30+</b><span>Years in practice</span></div>
-      <div><b>4.9</b><span>Google rating</span></div>
+      <div><b>64</b><span>Google reviews</span></div>
       <div><b>E-Affidavit</b><span>Federal High Court partner</span></div>
       <div><b>CBD</b><span>Abuja office</span></div>
     </div>
@@ -440,35 +460,41 @@
       <div class="ngrid">
         <article class="ncard">
           <span class="n">01</span>
-          <h3>Affidavits and oaths</h3>
-          <p>Sworn affidavits, statutory declarations, oaths, consent letters and certified copies, witnessed and sealed.</p>
+          <h3>Study and visa papers</h3>
+          <p>Certificates, transcripts, sponsor letters and bank statements for visas, study abroad and work.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20study%20or%20visa%20papers%20notarised." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
         <article class="ncard">
           <span class="n">02</span>
-          <h3>Wills and trusts</h3>
-          <p>Execution of wills and trusts, gift deeds, trust deeds, custody agreements, adoption papers and divorce documents.</p>
+          <h3>Affidavits and oaths</h3>
+          <p>Change of name, loss of document, age declaration. The Federal High Court e-affidavit portal, done with you.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20an%20affidavit." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
         <article class="ncard">
           <span class="n">03</span>
-          <h3>Company and commercial</h3>
-          <p>Company registration papers, contracts, deeds, loan agreements, property registration documents and powers of attorney.</p>
+          <h3>Powers of attorney and deeds</h3>
+          <p>For family abroad, land in the FCT, gifts and deeds of assignment.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20a%20power%20of%20attorney%20or%20a%20deed." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
         <article class="ncard">
           <span class="n">04</span>
-          <h3>Academics and qualifications</h3>
-          <p>Degree and qualification verification, document authenticity certification, and certification of translated documents.</p>
+          <h3>Company and commercial</h3>
+          <p>Contracts, board resolutions, loan agreements, company registration papers and certified true copies.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20company%20documents%20notarised." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
         <article class="ncard">
           <span class="n">05</span>
-          <h3>Apostille and embassy legalisation</h3>
-          <p>Documents bound for another country, including apostille certification, embassy legalisation and cross border compliance.</p>
+          <h3>Certified copies and translations</h3>
+          <p>True copies of originals, and translated documents certified for use here or abroad.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20certified%20copies%20or%20a%20translation%20notarised." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
         <article class="ncard">
           <span class="n">06</span>
-          <h3>Certified copies and signing</h3>
-          <p>Certified true copies, general notarisation, notarial certificate authentication, and drive through signing by arrangement.</p>
+          <h3>Wills, consent and family papers</h3>
+          <p>Travel consent for children, custody agreements, wills, trusts and adoption papers.</p>
+<a class="btn-send" href="https://wa.me/2347069004478?text=Hello%20Paramount%20Chambers%2C%20I%20need%20a%20family%20document%20notarised." target="_blank" rel="noopener">Send this on WhatsApp <span aria-hidden="true">&rarr;</span></a>
         </article>
-      </div>
+            </div>
     </div>
   </section>
 
@@ -484,9 +510,10 @@
             below and the application is filed from the chambers.
           </p>
           <ol class="steps">
-            <li><i>1</i><span><b>Passport photograph.</b> Recent, corporate standard, and compliant with court specifications.</span></li>
-            <li><i>2</i><span><b>Signature.</b> Clear and legible, written on a plain white background.</span></li>
-            <li><i>3</i><span><b>Identification.</b> NIN, international passport, driver licence or voter card.</span></li>
+            <li><i>1</i><span><b>Send a photo.</b> WhatsApp the document and say where it is going. The fixed price and the time come back in the reply.</span></li>
+            <li><i>2</i><span><b>Bring the original and your ID.</b> You sign in front of the notary at Suite D23, and he seals it.</span></li>
+            <li><i>3</i><span><b>Ministry of Foreign Affairs.</b> Where the document is bound for abroad, the chambers takes it through authentication. Certificates go to the Ministry of Education first.</span></li>
+            <li><i>4</i><span><b>Embassy or collection.</b> Ready for your embassy appointment, or collected from the chambers when it is done.</span></li>
           </ol>
           <a class="btn btn-brass" href="https://wa.me/2347069004478?text=Good%20day%2C%20I%20would%20like%20to%20apply%20for%20an%20e-affidavit." target="_blank" rel="noopener">Start an e-affidavit</a>
         </div>
@@ -560,6 +587,38 @@
     </div>
   </section>
 
+
+  <section class="block" id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">In their words</p>
+        <h2>4.9 from 64 clients <em>on Google.</em></h2>
+      </div>
+      <div class="rgrid">
+        <figure class="rcard">
+          <div class="rstars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>The right place to sort out all your legal issues, and a place to get your documents notarised without any fear.</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+        <figure class="rcard">
+          <div class="rstars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>I love the work that was delivered. It was neat and swift. Customer service took time to explain all the relevant details.</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+        <figure class="rcard">
+          <div class="rstars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>Your matters are also handled professionally. Talk about the warmth and kindness you get.</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+        <figure class="rcard">
+          <div class="rstars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>Fast, experienced and professional notaries.</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="chambers" style="background:var(--paper-2);border-block:1px solid var(--line-soft)">
     <div class="wrap">
       <div class="principal">
@@ -570,11 +629,12 @@
         </div>
         <div>
           <p class="eyebrow">Principal counsel</p>
-          <h2>Peter Casimir</h2>
-          <p class="role">Notary Public &amp; Principal Counsel</p>
+          <h2>Chidi P. Casimir, Esq.</h2>
+          <p class="role">Notary Public, SCN020097 &middot; Principal Counsel</p>
           <p>
-            Peter Casimir leads Paramount Chambers &amp; Notary Public in the Central Business District of Abuja,
-            with over thirty years of local and international practice behind the chambers. The work spans
+            Chidi P. Casimir leads Paramount Chambers &amp; Notary Public in the Central Business District of Abuja.
+            He was trained in Nigeria and in England, LL.B (Benin), LL.B (Bristol) and LL.M (Wales), with over
+            thirty years of practice behind the chambers. The work spans
             courtroom advocacy, corporate filings, property due diligence and notarial acts for clients at home
             and abroad.
           </p>
@@ -607,7 +667,7 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
             <div>
               <h4>Address</h4>
-              <p>Suite D23, Danziyal Plaza, NAL Boulevard, behind Grande Square, near Fraser Suites, Central Business District, Abuja, FCT.</p>
+              <p>Suite D23, 3rd floor, Danziyal Plaza, NAL Boulevard, Central Business District, Abuja, FCT. Opposite NNPC Mega Station.</p>
             </div>
           </div>
           <div class="drow">
@@ -693,7 +753,7 @@
           </div>
           <div class="cline" style="border-bottom:0">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-            <div><b>Office</b><span>Suite D23, Danziyal Plaza, NAL Boulevard, Central Business District, Abuja</span></div>
+            <div><b>Office</b><span>Suite D23, 3rd floor, Danziyal Plaza, NAL Boulevard, Central Business District, Abuja</span></div>
           </div>
         </div>
         <form class="enq" id="enq" novalidate>
